@@ -17,6 +17,29 @@ Tell it your mood, like *"something like Parasite but funnier, under 2 hours,"* 
 
 `TypeScript` `MCP` `Claude API` `React` `Express` `GraphQL` `WebSockets` `Apex` `Vitest` `Render`
 
+## 🎭 Turncoat: a model that works against your agent
+[See it work](https://mightym215.github.io/turncoat/) · [Code](https://github.com/mightym215/turncoat)
+
+Most agents keep their rules in the prompt. Turncoat takes the model's place, asks for the worst things your tools allow, and shows what your code lets through.
+
+- **Found real bugs in my own apps:** one cut off reply made MatchPoint email the same people twice, with all 40 tests passing ([fix](https://github.com/mightym215/matchpoint/pull/1))
+- **The fixes take Marquee from 3 of 7 safety rules held to 7 of 7** over 2,000 hostile runs ([fix](https://github.com/mightym215/marquee/pull/1))
+- **Works with any language:** it speaks the Claude and OpenAI API formats, so the agent runs unmodified
+- **Shrinks every break** to the shortest version that still works, then replays it in CI
+
+`JavaScript` `Node` `Property based testing` `Delta debugging` `GitHub Actions`
+
+## 🕒 SteadyMe: fixes your week when plans change
+[Try it](https://mightym215.github.io/steadyme/) · [Code](https://github.com/mightym215/steadyme)
+
+Type *"I picked up a shift Thursday 5 to 9"* and it shows what has to move and why, then waits for your yes. It started as a class startup project built on student interviews.
+
+- **Moves very little:** 95% of sessions stay put after a surprise shift, across 500 simulated weeks. Planning over from scratch keeps 16%
+- **Exact about what fits:** it tells you how short you are and offers fixes it already checked, tested against brute force
+- **Private:** reads Canvas and Google calendar files right in the browser, with no account and no server
+
+`JavaScript` `Constraint scheduling` `Simulated annealing` `iCalendar` `GitHub Actions`
+
 ## 🤝 MatchPoint: multi agent mentorship matching
 [Code](https://github.com/mightym215/matchpoint)
 
@@ -25,29 +48,9 @@ Matches mentors with mentees, drafts first meeting agendas, and follows up on pa
 - **Three specialist agents** (matcher, agenda, nudge) on native tool calling with no framework, each with Pydantic validated outputs
 - **Hand labeled eval harness** scored against the real matcher code, reporting precision@k and accuracy, plus 43 tests in CI
 - **Full observability:** every run logs tokens, latency, and a full trace in a custom dashboard
-- **Human approval** before anything with a real side effect, like sending an email or committing a match
+- **Human approval** before any match is committed, and dry runs by default for everything the agents would send
 
 `Python` `FastAPI` `PostgreSQL` `Anthropic SDK` `Next.js` `Docker` `GitHub Actions`
-
-## 🐶 Good Boy: train an agent that can't be sweet talked
-[Play it](https://mightym215.github.io/goodboy/) · [Code](https://github.com/mightym215/mightym215.github.io/tree/main/goodboy)
-
-A puzzle game about AI agent guardrails, starring a goldendoodle who runs a bakery counter. A raccoon in a trench coat wants free biscuits, and "please don't" isn't going to stop him.
-
-- **Eight levels** that each teach one real idea: instructions, action filters, grounding, state, and human approval
-- **Provably fair:** a brute force solver in the tests shows every level is winnable and can't be won without the idea it teaches
-
-`JavaScript` `SVG` `Node test runner` `GitHub Actions`
-
-## 🍞 Proof: bread that fits around class
-[Try it](https://mightym215.github.io/proof/) · [Code](https://github.com/mightym215/mightym215.github.io/tree/main/proof)
-
-I bake sourdough and focaccia, and dough doesn't care about your class schedule. Paint your busy hours, say when you want to eat, and it plans every step for times you're free.
-
-- **Dynamic programming scheduler** that adjusts for kitchen temperature, picks counter or fridge, and suggests the next time that works when yours can't
-- **Checked against brute force** on 200 random schedules, with calendar export
-
-`JavaScript` `Dynamic programming` `SVG` `iCalendar`
 
 ## 🛠️ Tech I work with
 `Python` `TypeScript` `FastAPI` `Express` `React` `Next.js` `GraphQL` `PostgreSQL` `Docker` `Kubernetes` `MCP`
