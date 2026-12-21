@@ -29,6 +29,26 @@ Matches mentors with mentees, drafts first meeting agendas, and follows up on pa
 
 `Python` `FastAPI` `PostgreSQL` `Anthropic SDK` `Next.js` `Docker` `GitHub Actions`
 
+## 🐶 Good Boy: train an agent that can't be sweet talked
+[Play it](https://mightym215.github.io/goodboy/) · [Code](https://github.com/mightym215/mightym215.github.io/tree/main/goodboy)
+
+A puzzle game about AI agent guardrails, starring a goldendoodle who runs a bakery counter. A raccoon in a trench coat wants free biscuits, and "please don't" isn't going to stop him.
+
+- **Eight levels** that each teach one real idea: instructions, action filters, grounding, state, and human approval
+- **Provably fair:** a brute force solver in the tests shows every level is winnable and can't be won without the idea it teaches
+
+`JavaScript` `SVG` `Node test runner` `GitHub Actions`
+
+## 🍞 Proof: bread that fits around class
+[Try it](https://mightym215.github.io/proof/) · [Code](https://github.com/mightym215/mightym215.github.io/tree/main/proof)
+
+I bake sourdough and focaccia, and dough doesn't care about your class schedule. Paint your busy hours, say when you want to eat, and it plans every step for times you're free.
+
+- **Dynamic programming scheduler** that adjusts for kitchen temperature, picks counter or fridge, and suggests the next time that works when yours can't
+- **Checked against brute force** on 200 random schedules, with calendar export
+
+`JavaScript` `Dynamic programming` `SVG` `iCalendar`
+
 ## 🛠️ Tech I work with
 `Python` `TypeScript` `FastAPI` `Express` `React` `Next.js` `GraphQL` `PostgreSQL` `Docker` `Kubernetes` `MCP`
 
